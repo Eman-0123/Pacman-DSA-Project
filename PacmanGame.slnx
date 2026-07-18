@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PacmanGame.vcxproj" Id="2c3e9f09-690c-4eb4-bc37-a8cca0a8c26b" />
+</Solution>
